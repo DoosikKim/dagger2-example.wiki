@@ -29,7 +29,7 @@ Google에서 open source로 관리되는 라이브러리를 사용하기 때문�
 Compile time이 길어질 수 있음.
  
 ### Annotations
-1. 의존성 주입 Annotations: 컴파일 시 Dagger가 생성한 코드에 의해 의존성이 주입
+1. 의존성 주입 Annotations: 컴파일 시 Dagger가 생성한 코드에 의해 의존성이 주입..
 @Inject: 의존성 주입이 필요, Dagger에 의존성 요청
 @Module: 의존성 제공 클래스
 @Provide: @Module내부에서 @Inject에 주입할 객체를 생성

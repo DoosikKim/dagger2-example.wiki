@@ -29,17 +29,17 @@ Google에서 open source로 관리되는 라이브러리를 사용하기 때문�
 Compile time이 길어질 수 있음.
  
 ### Annotations
-1. 의존성 주입 Annotations: 컴파일 시 Dagger가 생성한 코드에 의해 의존성이 주입..
-@Inject: 의존성 주입이 필요, Dagger에 의존성 요청
-@Module: 의존성 제공 클래스
-@Provide: @Module내부에서 @Inject에 주입할 객체를 생성
-@Component: Injector, @Inject와 @Module사이의 연결고리
-2. Scope Annotations: 객체의 lifecycle 설정
-@Scope: Custom Scope를 만들 때 사용
-@Singleton: Pre-define된 Scope, Application Scope를 갖는다.
-3. Qualifier Annotations: 같은 return타입을 가진 다른 객체를 구분할 때 사용
-@Qualifier: Custom Qualifier를 만들 때 사용
-@Named: Pre-define된 Qualifier, @Inject와 @Provides에 같은 이름을 붙여 구분한다.
+1. 의존성 주입 Annotations: 컴파일 시 Dagger가 생성한 코드에 의해 의존성이 주입  
+@Inject: 의존성 주입이 필요, Dagger에 의존성 요청  
+@Module: 의존성 제공 클래스  
+@Provide: @Module내부에서 @Inject에 주입할 객체를 생성  
+@Component: Injector, @Inject와 @Module사이의 연결고리  
+2. Scope Annotations: 객체의 lifecycle 설정  
+@Scope: Custom Scope를 만들 때 사용  
+@Singleton: Pre-define된 Scope, Application Scope를 갖는다.  
+3. Qualifier Annotations: 같은 return타입을 가진 다른 객체를 구분할 때 사용  
+@Qualifier: Custom Qualifier를 만들 때 사용  
+@Named: Pre-define된 Qualifier, @Inject와 @Provides에 같은 이름을 붙여 구분한다.  
  
  
 ### References
